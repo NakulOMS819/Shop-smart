@@ -1,0 +1,23 @@
+.star {
+  cursor: pointer;
+  display: inline-flex; /* ✅ fix: proper display */
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  margin: 2px; /* small gap between stars */
+}
+
+.star svg {
+  width: 24px;   /* ensure size is consistent */
+  height: 24px;
+  pointer-events: none; /* prevent blocking click on parent span */
+}
+
+.star:hover {
+  transform: scale(1.2);
+  opacity: 0.9;
+}
+
+.star:active {
+  transform: scale(1.1);
+}

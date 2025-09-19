@@ -1,0 +1,17 @@
+.wrapper {
+  display: flex;
+  align-items: center;   /* keeps stars and text vertically aligned */
+  gap: 8px;              /* space between stars and paragraph */
+  margin-bottom: 16px;
+}
+
+.stars {
+  display: flex;
+  gap: 6px;              /* small gap between each star */
+}
+
+.ratingText {
+  font-size: 14px;
+  color: #444;
+  margin: 0;
+}
